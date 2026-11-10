@@ -75,3 +75,7 @@ BS Computer Science Student
 
 Focused on .NET Development, Problem Solving, and Software Engineering
 
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daim_Ali-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/daimx1214/)
