@@ -1,81 +1,67 @@
-# 🏦 Console Banking Application (C++)
+# Banking Management System (C++)
 
-A command-line based banking simulator designed to demonstrate structured programming and object-oriented design principles in C++. This application replicates essential banking workflows in a simplified environment.
+A console-based banking application written in C++, built as a university Object-Oriented Programming project. It models a bank account with encapsulation and demonstrates an inheritance-based account hierarchy.
 
-## 📖 Project Summary
+## Overview
 
-This program provides a minimal yet functional simulation of a banking system where users can manage a single account through a text-based interface. The goal of the project is to practice designing modular code, handling user input effectively, and maintaining data integrity using encapsulation.
+The repository contains two standalone programs:
 
-It serves as a foundational project for understanding how real-world systems can be modeled programmatically.
-## ✨ Key Functionalities
+| File | Description |
+|---|---|
+| `Banking system.cpp` | Menu-driven single-account program built around a `BankAccount` class with private account number, holder name and balance. |
+| `Inheritance 2(Banking System).cpp` | Inheritance exercise: a base `Account` class (account number, balance, virtual functions) extended by `SavingsAccount` and `CheckingAccounts`. |
 
-* Create and initialize a bank account with user details
-* Add funds with proper validation to prevent invalid input
-* Withdraw money while ensuring sufficient balance
-* Display account information including current balance
-* Continuous interaction through a loop-driven menu system
-* Controlled access to data using private class members
+## Features
 
-## 🛠️ Tech Stack & Concepts
+- Open an account with holder details
+- Deposit money with input validation
+- Withdraw money with insufficient-balance checks
+- View account details and current balance
+- Loop-driven console menu (Deposit / Withdraw / Account Detail / Exit)
+- Private data members with access through member functions (encapsulation)
+- Account class hierarchy using inheritance and virtual functions
 
-* **Programming Language:** C++
-* **Concepts Applied:**
+## Tech Stack
 
-  * Object-Oriented Programming
-  * Encapsulation and Data Protection
-  * Function-based modular design
-  * Input validation and error handling
-* **Tools:** Any standard C++ IDE or compiler
+- **Language:** C++
+- **Concepts:** Classes and objects, encapsulation, inheritance, virtual functions, menu-driven console I/O
+- **Compiler:** g++ (or any standard C++ compiler)
 
-## 🧱 Implementation Details
+## How to Compile & Run
 
-The application revolves around a class that represents a bank account, storing all necessary information such as account ID, account holder name, and balance as private attributes.
+```bash
+git clone https://github.com/Daimx1214/Banking-Management-System.git
+cd Banking-Management-System
 
-Operations like deposit, withdrawal, and display are implemented as member functions. A loop in the main function ensures that the program remains active until the user decides to terminate it.
+# Main menu-driven program
+g++ "Banking system.cpp" -o banking
+./banking
 
-## ⚙️ Getting Started
-
-### Requirements
-
-* C++ compiler (e.g., g++)
-
-### Run the Program
-
-```bash id="run_code"
-git clone https://github.com/Daimx1214/console-banking-app.git
-cd console-banking-app
-
-g++ main.cpp -o app
-./app
+# Inheritance-based version
+g++ "Inheritance 2(Banking System).cpp" -o banking-inheritance
+./banking-inheritance
 ```
-## 🧪 How to Use
 
-After running the program, a menu will appear. Select an option by entering the corresponding number to perform actions such as creating an account, depositing funds, withdrawing money, or viewing account details.
+On Windows, run `banking.exe` instead of `./banking`.
 
-## 🚧 Possible Extensions
+## Learning Outcomes
 
-* Introduce authentication (PIN or password system)
-* Store account data using file handling for persistence
-* Support multiple users with dynamic data structures
-* Add transaction logs for tracking operations
-* Expand into a graphical or web-based interface
+- Modelling a real-world system (bank account) as a class
+- Protecting data with private members and controlled member functions
+- Validating user input and guarding against invalid withdrawals
+- Extending a base class into specialised account types
 
-## 🎯 Learning Outcomes
+## Possible Extensions
 
-* Strengthened understanding of OOP fundamentals in C++
-* Gained experience in building interactive console programs
-* Learned how to validate and manage user input safely
-* Improved ability to structure and organize code logically👨‍💻 Author
+- PIN/password authentication
+- File handling for persistent account data
+- Multiple accounts with transaction history
 
-## 👨‍💻 Author
+## Author
 
-**Daim Ali**
+**Daim Ali** — BS Computer Science student at MNS University of Agriculture, Multan, focused on .NET development, problem solving and software engineering.
 
-BS Computer Science Student
-
-Focused on .NET Development, Problem Solving, and Software Engineering
-
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daim_Ali-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/daimx1214/)
+- Portfolio: https://daim-portfolio-wine.vercel.app
+- LinkedIn: https://www.linkedin.com/in/daimx1214
+- Fiverr: https://www.fiverr.com/daimx1214
+- Email: daimx1214@gmail.com
